@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b14"><meta name="description" content="Create a temporary email inbox with SANAWAR TEMP MAIL.">
+<title>SANAWAR TEMP MAIL — Private Temporary Inbox</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">S</span><span>SANAWAR <b>TEMP MAIL</b></span></a><div class="top-right"><span class="live-dot"></span><span>MAIL SERVICE</span><span class="version">BETA</span></div></header>
+<main class="shell"><section class="hero"><div class="eyebrow"><span class="spark">✦</span> FAST · SIMPLE · TEMPORARY</div><h1>Your inbox.<br><span>On your terms.</span></h1><p class="hero-copy">Create a disposable email address in seconds. Receive messages without sharing your personal inbox.</p></section>
+<section class="workspace"><div class="workspace-head"><div><div class="section-kicker">YOUR TEMPORARY ADDRESS</div><h2>Mail workspace</h2></div><div class="secure-pill"><span>●</span> SESSION ONLY</div></div>
+<div class="address-card"><div class="address-icon">✉</div><div class="address-content"><span class="mini-label">ACTIVE EMAIL ADDRESS</span><div id="address" class="address">Generate an email to begin</div></div><button id="copyBtn" class="icon-button" disabled title="Copy address">▢</button></div>
+<div class="actions"><button id="generateBtn" class="primary-button"><span>✦</span> Generate new email</button><button id="refreshBtn" class="secondary-button" disabled>↻ <span>Refresh inbox</span></button></div>
+<div class="mailbox-meta"><span id="status"><i class="status-dot"></i> Waiting for your email</span><span id="expiry">No active session</span></div>
+<div class="inbox"><div class="inbox-head"><div><h3>Inbox</h3><p>Your incoming messages appear here</p></div><span id="count" class="count">0</span></div>
+<div id="messageList" class="message-list"><div class="empty-state"><div class="empty-icon">▤</div><b>Your inbox is empty</b><span>Generate an address and wait for incoming messages.</span></div></div><div id="messageView" class="message-view hidden"></div></div>
+<div class="footnote"><span>↻ Auto-refresh every 10 seconds</span><span>Messages depend on the email provider</span></div></section>
+<section class="notice"><span class="notice-icon">ⓘ</span><p><b>Use responsibly.</b> Temporary email is not suitable for banking, password recovery, or sensitive accounts. Do not use it to bypass services' rules. Avoid sharing personal information.</p></section></main>
+<footer>© <span id="year"></span> SANAWAR TECH <span>·</span> TEMP MAIL</footer><div id="toast" class="toast" role="status"></div><script src="/app.js" defer></script></body></html>
